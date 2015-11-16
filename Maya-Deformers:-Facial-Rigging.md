@@ -35,7 +35,7 @@ Cluster Deformer gives a handle to a set of vertices. Modifying that handle adju
 ## Notes
 <https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2016/ENU/Maya/files/GUID-27D81891-8571-4F64-A79F-EF6ABC7D5484-htm.html>
 
-This deformer feels like more of a building block than a really helpful tool. If the goal is a deformation that can be described as "a transform applied to a subset of vertices," then the cluster deformer is the correct tool. Anything more complex can be better accomplished with a different deformer in less steps
+This deformer feels like more of a building block than a really helpful tool. If the goal is a deformation that can be described as "a transform applied to a subset of vertices," then the cluster deformer is the correct tool. For most tasks of any higher complexity, we would be better served by making use of a different deformer.  Note, however, that cluster deformers may be useful for the creation of shapes that may then be easily used as keys for the blend shape deformer.
 * It is very easy to create a cluster deformer
 * Cluster deformers describe modifications of a collection of vertices
 * Cluster deformers have no built-in constraint
@@ -45,6 +45,17 @@ This deformer feels like more of a building block than a really helpful tool. If
 Instead of applying a texture as a material on an object, use a texture to adjust the vertices. This is hard to describe but the effect is that the darker parts of the texture result in depressions, while the lighter parts of the texture result in mounds.
 
 ## Notes
-https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/GUID-3B002998-EFC0-4C30-B19C-C96812BF4B92-htm.html
+<https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/GUID-3B002998-EFC0-4C30-B19C-C96812BF4B92-htm.html>
 
 This could be an interesting method for adjusting a topology based on a 2D PNG applied as a texture deformer. Ultimately though, this doesn't give more than vertices transformation based on a PNG which is much less powerful than manually adjusting the vertices in 3D space. This type of deformer is much more useful when used for terrain, such as making a mountain range with dips/ridges that match the material texture painted onto the mesh.
+
+
+# Wire Deformer
+In wire deformation, we make use of a NURBS curve that encloses and binds some set of the vertices on our face mesh.  When we manipulate the curve, the geometry bound within that curve is altered sympathetically.  The end result is not dissimilar to the output of a cluster deformer, but with the caveat that we may have a somewhat more natural feeling level of control, if we created our NURBS object correctly. 
+
+## Notes
+<https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/Wire-deformer-htm.html>
+
+Blend shapes give us the ability to automate something like traditional hand-drawn animation techniques: we've got some key frames, but the work in between isn't very important.  Cluster deformers are a bit more like claymation: we have complete and utter control over the shape of the object, but nothing is handled for us, so we're going to have to do a lot of manual work.  Wire deformers, in this context, are a bit more like attaching strings to some figurines and turning the whole affair into a puppet show.  We might sacrifice a bit of fine-grained control, but for an equivalent amount of effort with a cluster deformer, the wire deformer tends to produce much nicer looking results.
+
+
