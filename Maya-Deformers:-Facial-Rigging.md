@@ -1,11 +1,18 @@
 Table of Contents
 1. [Blend Shape](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#blend-shape) 
+
 2. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#cluster-deformer) 
-3. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#texture-deformer) 
+
+3. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#texture-deformer)
+ 
 4. [Wire Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wire-deformer) 
+
 5. [Cluster/Lattice Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wrap-deformer-lattice-deformer) 
+
 6. [Muscle Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#muscle-deformer) 
+
 7. needs [wiki magic](http://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic) 
+
 8. needs wiki magic 
 ***
 
