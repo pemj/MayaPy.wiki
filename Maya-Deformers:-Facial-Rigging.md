@@ -3,7 +3,9 @@ To make our face change its appearance, we will be using some of the deformers t
 # Blend Shape
 The concept of a blend shape is to have an interpolation between two identical geometries/meshes that have different shapes. We can apply many blend shapes to one mesh. The result is a collection of "Blend Shape Sliders" that give finite control over a collection of deformers of a geometry.
 
-## Ryan's Notes
+## Notes
+<http://www.lynda.com/Maya-tutorials/Manipulating-faces-blend-shapes/191956/437083-4.html>
+
 This seems like a very easy to use deformer that can accomplish our needs. When looking at facial rigging tutorials that use blend shapes, each component of the face is modified using a different blend shape and the end result is that each deformation can be induced with varying amounts of intensity. Deforming with a blend shape offers very precise control of deformations. There is a good bit of manual effort to perform deformations using this method.
 * Cannot use the blend shape with Object Transformations, can only be applied to mesh/vertices modifications
 
@@ -20,3 +22,16 @@ Adding a blend shape deformer to a mesh:
 3. Select DeformedMesh, Shift-select original mesh, **Anim Deform | Blend Shape**
 4. Now the the blend shape has been created, to use it simply goto **Windows | Animation Editors | Blend Shapes**
 5. There will be a slider with the title "DeformedMesh", adjust that slider to see the blend shape applied to the original mesh.
+
+# Cluster Deformer
+Cluster Deformer gives a handle to a set of vertices. Modifying that handle adjusts the vertices and mesh just as if the user had adjusted those vertices manually. The benefit being that the vertices to be deformed can be chosen one time then arbitrarily modified.
+
+## Notes
+<https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2016/ENU/Maya/files/GUID-27D81891-8571-4F64-A79F-EF6ABC7D5484-htm.html>
+
+This deformer feels like more of a building block than a really helpful tool. If the goal is a deformation that can be described as "a transform applied to a subset of vertices," then the cluster deformer is the correct tool. Anything more complex can be better accomplished with a different deformer in less steps
+* It is very easy to create a cluster deformer
+* Cluster deformers describe modifications of a collection of vertices
+* Cluster deformers have no built-in constraint
+  * once a cluster deformer is created it can be transformed in any way
+
