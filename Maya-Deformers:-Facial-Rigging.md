@@ -59,3 +59,14 @@ In wire deformation, we make use of a NURBS curve that encloses and binds some s
 Blend shapes give us the ability to automate something like traditional hand-drawn animation techniques: we've got some key frames, but the work in between isn't very important.  Cluster deformers are a bit more like claymation: we have complete and utter control over the shape of the object, but nothing is handled for us, so we're going to have to do a lot of manual work.  Wire deformers, in this context, are a bit more like attaching strings to some figurines and turning the whole affair into a puppet show.  We might sacrifice a bit of fine-grained control, but for an equivalent amount of effort with a cluster deformer, the wire deformer tends to produce much nicer looking results.
 
 
+
+
+# Wrap Deformer, Lattice Deformer
+The lattice deformer may be thought of almost as a special case of more general wrap deformers.  A lattice deformer produces a polygonal cube surrounding an object, which acts something like a 3D wire deformer projected around the entire object: by manipulating the vertices of the cube surrounding the object of interest, the object is deformed in a like fashion.  Wrap deformers, more generally, allow you to use NURBS polygons in arbitrary positions (both inside and outside of an object) to exert influence over an object.  This is helpful for situations in which you want to cause vertices to protrude, not just in a particular direction, but in a particular shape, say, around a cone, or a bisected cylinder.
+
+## Notes
+<https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/Wrap-deformer-htm.html>
+<http://download.autodesk.com/global/docs/maya2013/en_us/index.html?url=files/Lattice_deformer_What_are_lattice_deformers_.htm,topicNumber=d30e328417>
+
+Lattice deformers look like they'll exert too much control over most of our model (though they might be a low overhead way to alter the eccentricity of the head) to be very useful.  Wrap deformers seem very powerful, but they seem like overkill for our needs.  If we wanted to, say, make the eyes bulge out of the head as one degree of freedom for our face, this might actually be quite helpful, as it seems like you could use a wrap deformer to attach a sphere inside the head to the movement of the region by the eye, causing it to protrude somewhat grotesquely.
+
