@@ -1,4 +1,18 @@
-To make our face change its appearance, we will be using some of the deformers that Maya provides. This document will discuss our investigations and some usage of each of these deformers.
+Table of Contents
+1. [Blend Shape](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#blend-shape)
+2. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#cluster-deformer)
+3. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#texture-deformer)
+4. [Wire Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wire-deformer)
+5. [Cluster/Lattice Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wrap-deformer-lattice-deformer)
+6. [Muscle Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#muscle-deformer)
+7. needs [wiki magic](http://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic)
+8. needs wiki magic
+***
+
+
+
+
+1. To make our face change its appearance, we will be using some of the deformers that Maya provides. This document will discuss our investigations and some usage of each of these deformers.
 
 **NOTICE:** There is warning that is common to almost all of these deformers that indicates that animation/rigging should only be performed on a polished/completed mesh.
 > Danger:
