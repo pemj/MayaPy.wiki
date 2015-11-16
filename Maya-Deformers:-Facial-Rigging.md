@@ -35,3 +35,10 @@ This deformer feels like more of a building block than a really helpful tool. If
 * Cluster deformers have no built-in constraint
   * once a cluster deformer is created it can be transformed in any way
 
+# Texture Deformer
+Instead of applying a texture as a material on an object, use a texture to adjust the vertices. This is hard to describe but the effect is that the darker parts of the texture result in depressions, while the lighter parts of the texture result in mounds.
+
+## Notes
+https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/GUID-3B002998-EFC0-4C30-B19C-C96812BF4B92-htm.html
+
+This could be an interesting method for adjusting a topology based on a 2D PNG applied as a texture deformer. Ultimately though, this doesn't give more than vertices transformation based on a PNG which is much less powerful than manually adjusting the vertices in 3D space. This type of deformer is much more useful when used for terrain, such as making a mountain range with dips/ridges that match the material texture painted onto the mesh.
