@@ -10,7 +10,7 @@
  
 5. [Wire Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wire-deformer) 
 
-6. [Cluster/Lattice Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wrap-deformer-lattice-deformer) 
+6. [Wrap/Lattice Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wrap-deformer-lattice-deformer) 
 
 7. [Muscle Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#muscle-deformer) 
 
@@ -95,7 +95,7 @@ Blend shapes give us the ability to automate something like traditional hand-dra
 
 
 # Wrap Deformer, Lattice Deformer
-The lattice deformer may be thought of almost as a special case of more general wrap deformers.  A lattice deformer produces a polygonal cube surrounding an object, which acts something like a 3D wire deformer projected around the entire object: by manipulating the vertices of the cube surrounding the object of interest, the object is deformed in a like fashion.  Wrap deformers, more generally, allow you to use NURBS polygons in arbitrary positions (both inside and outside of an object) to exert influence over an object.  This is helpful for situations in which you want to cause vertices to protrude, not just in a particular direction, but in a particular shape, say, around a cone, or a bisected cylinder.
+The lattice deformer may be thought of almost as a special case of more general wrap deformers.  A lattice deformer produces a polygonal cube surrounding an object, which acts something like a 3D wire deformer projected around the entire object: by manipulating the vertices of the cube surrounding the object of interest, the object is deformed in a like fashion.  Wrap deformers, more generally, allow you to use NURBS polygons in arbitrary positions (both inside and outside of an object) to exert influence over a mesh.  This is helpful for situations in which you want to cause vertices to protrude, not just in a particular direction, but in a particular shape, say, around a cone, or a bisected cylinder.  This particular trick makes use of [Influence Objects](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#influence-objects), which are discussed later.
 
 ## Notes
 <https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/Wrap-deformer-htm.html>
@@ -122,3 +122,13 @@ Autodesk periodically names things very accurately: in this case, the point on c
 <http://download.autodesk.com/us/maya/2010help/index.html?url=Skin_Deformation_Apply_the_Muscle_deformer.htm,topicNumber=d0e366198>
 
 This seems like a very useful primitive for a number of tasks that are probably not ours.  Maybe if we were using some kind of separate NURBS curve to represent, say, eyebrows?  Then we could use this deformer to wonkify the eyebrows easily.  But, that sounds like a weird way to implement eyebrows in the first place.  Like I said above, we could stack it with wire deformers (or wrap deformers, I think), but I don't see a use case for that at the moment. All in all, I'm not getting a real "this is super useful vibe" from this particular tool at the moment. 
+
+
+
+# Influence Objects
+I actually talked a bit about influence objects earlier, up in the section on wrap deformers.  Influence, in this sense of the word, is the degree to which a shape may be altered by the influence of some external object.  Much like gravity, it can be visualized as a sort of field emanating from our chosen object, with the caveat that we can use a little paintbrush-y tool to alter the field at any point we like.  Once again, this is handy when we want to make things protrude in specific ways.  The example discussed in the documentation considers making the bend in an elbow look more natural by creating a sphere inside the joint and moving it to deform the bend.
+
+## Notes
+<http://download.autodesk.com/us/maya/2009help/index.html?url=Smooth_skinning_Influence_objects.htm,topicNumber=d0e21058>
+
+As was mentioned in the [Wrap Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wrap-deformer-lattice-deformer) section, this seems marginally useful, but perhaps not what we want to focus on at the moment.  It could produce some realistic bulge-y eyeballs, but, we could probably make that happen more easily with a cluster deformer or wire deformer.
