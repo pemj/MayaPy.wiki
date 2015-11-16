@@ -16,7 +16,7 @@
 
 8. [Point on Curve Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#point-on-curve-deformer)
 
-9. needs [wiki magic](http://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic) 
+9. [Influence Objects](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#influence-objects) 
 
 
 
