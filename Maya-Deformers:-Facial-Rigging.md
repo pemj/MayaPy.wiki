@@ -1,5 +1,7 @@
 ### Table of Contents:
 
+1. [Preamble](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#notes)
+
 1. [Blend Shape](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#blend-shape) 
 
 2. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#cluster-deformer) 
@@ -15,12 +17,13 @@
 7. needs [wiki magic](http://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic) 
 
 8. needs wiki magic 
+
 ***
 
 
 
-
-1. To make our face change its appearance, we will be using some of the deformers that Maya provides. This document will discuss our investigations and some usage of each of these deformers.
+# Notes
+To make our face change its appearance, we will be using some of the deformers that Maya provides. This document will discuss our investigations and some usage of each of these deformers.
 
 **NOTICE:** There is warning that is common to almost all of these deformers that indicates that animation/rigging should only be performed on a polished/completed mesh.
 > Danger:
