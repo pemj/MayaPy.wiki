@@ -2,21 +2,23 @@
 
 1. [Preamble](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#notes)
 
-1. [Blend Shape](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#blend-shape) 
+2. [Blend Shape](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#blend-shape) 
 
-2. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#cluster-deformer) 
+3. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#cluster-deformer) 
 
-3. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#texture-deformer)
+4. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#texture-deformer)
  
-4. [Wire Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wire-deformer) 
+5. [Wire Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wire-deformer) 
 
-5. [Cluster/Lattice Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wrap-deformer-lattice-deformer) 
+6. [Cluster/Lattice Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wrap-deformer-lattice-deformer) 
 
-6. [Muscle Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#muscle-deformer) 
+7. [Muscle Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#muscle-deformer) 
 
-7. needs [wiki magic](http://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic) 
+8. [Point on Curve Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#point-on-curve-deformer)
 
-8. needs wiki magic 
+9. needs [wiki magic](http://tvtropes.org/pmwiki/pmwiki.php/Main/WikiMagic) 
+
+
 
 ***
 
@@ -30,6 +32,8 @@ To make our face change its appearance, we will be using some of the deformers t
 Avoid changing the number of a deformable object’s points (for example, CVs, vertices, or lattice points) after you create a deformer. Changing the number of points can lead to unexpected deformation effects. Try to be sure you are happy with the deformable object’s topology before you begin using deformers. Save a copy of the object in case you want to do further modeling later on.
 
 This warning unfortunately indicates that modeling efforts should be performed and completed prior to performing animation/rigging and that modeling *cannot* be done concurrently.
+
+
 
 # Blend Shape
 The concept of a blend shape is to have an interpolation between two identical geometries/meshes that have different shapes. We can apply many blend shapes to one mesh. The result is a collection of "Blend Shape Sliders" that give finite control over a collection of deformers of a geometry.
@@ -54,6 +58,8 @@ Adding a blend shape deformer to a mesh:
 4. Now the the blend shape has been created, to use it simply goto **Windows | Animation Editors | Blend Shapes**
 5. There will be a slider with the title "DeformedMesh", adjust that slider to see the blend shape applied to the original mesh.
 
+
+
 # Cluster Deformer
 Cluster Deformer gives a handle to a set of vertices. Modifying that handle adjusts the vertices and mesh just as if the user had adjusted those vertices manually. The benefit being that the vertices to be deformed can be chosen one time then arbitrarily modified.
 
@@ -66,6 +72,8 @@ This deformer feels like more of a building block than a really helpful tool. If
 * Cluster deformers have no built-in constraint
   * once a cluster deformer is created it can be transformed in any way
 
+
+
 # Texture Deformer
 Instead of applying a texture as a material on an object, use a texture to adjust the vertices. This is hard to describe but the effect is that the darker parts of the texture result in depressions, while the lighter parts of the texture result in mounds.
 
@@ -73,6 +81,7 @@ Instead of applying a texture as a material on an object, use a texture to adjus
 <https://knowledge.autodesk.com/support/maya/learn-explore/caas/CloudHelp/cloudhelp/2015/ENU/Maya/files/GUID-3B002998-EFC0-4C30-B19C-C96812BF4B92-htm.html>
 
 This could be an interesting method for adjusting a topology based on a 2D PNG applied as a texture deformer. Ultimately though, this doesn't give more than vertices transformation based on a PNG which is much less powerful than manually adjusting the vertices in 3D space. This type of deformer is much more useful when used for terrain, such as making a mountain range with dips/ridges that match the material texture painted onto the mesh.
+
 
 
 # Wire Deformer
@@ -85,7 +94,6 @@ Blend shapes give us the ability to automate something like traditional hand-dra
 
 
 
-
 # Wrap Deformer, Lattice Deformer
 The lattice deformer may be thought of almost as a special case of more general wrap deformers.  A lattice deformer produces a polygonal cube surrounding an object, which acts something like a 3D wire deformer projected around the entire object: by manipulating the vertices of the cube surrounding the object of interest, the object is deformed in a like fashion.  Wrap deformers, more generally, allow you to use NURBS polygons in arbitrary positions (both inside and outside of an object) to exert influence over an object.  This is helpful for situations in which you want to cause vertices to protrude, not just in a particular direction, but in a particular shape, say, around a cone, or a bisected cylinder.
 
@@ -95,6 +103,8 @@ The lattice deformer may be thought of almost as a special case of more general 
 
 Lattice deformers look like they'll exert too much control over most of our model (though they might be a low overhead way to alter the eccentricity of the head) to be very useful.  Wrap deformers seem very powerful, but they seem like overkill for our needs.  If we wanted to, say, make the eyes bulge out of the head as one degree of freedom for our face, this might actually be quite helpful, as it seems like you could use a wrap deformer to attach a sphere inside the head to the movement of the region by the eye, causing it to protrude somewhat grotesquely.
 
+
+
 # Muscle Deformer
 The Muscle Deformer is intended to create a sort of muscle fiber shape and bind its properties to a pair of endpoint such as a "joint," such that a change in flexion of that joint results in the stretching or compression of that muscle's shape, and the displacement of the muscle to correspond to a changed endpoint (due to the flexion of the joint in question).  By combining this with a wrap deformer, we can imagine causing a layer of skin over -- say, a bicep -- to automatically bulge or flatten in a realistic manner as an arm is flexed.  Indeed, there is a whole set of Maya tools dedicated to combining muscle deformers with skin-like surfaces in order to make such an operation easier.  Addendum: a physical joint isn't actually required: similar to real muscles, we could join the muscle fiber to loci on the face surface to create creases or stretches of nearby surfaces.
 
@@ -102,3 +112,13 @@ The Muscle Deformer is intended to create a sort of muscle fiber shape and bind 
 <http://download.autodesk.com/us/maya/2010help/index.html?url=Skin_Deformation_Apply_the_Muscle_deformer.htm,topicNumber=d0e366198>
 
 Muscle deformers are super exciting, and it looks like, if we so desired, we could use them to create an anatomically correct face model, complete with human musculature that causes the face to stretch, wrinkle, bend, and jiggle, much the same way a real face would.  This would, however, be overkill of the highest order: well outside the scope of this class, well beyond the time allotted by this class, and generally more difficult than I'd care to imagine in much detail.  I would prefer to avoid using this one.
+
+
+
+# Point-on-curve Deformer
+Autodesk periodically names things very accurately: in this case, the point on curve deformer is exactly what it says on the tin.  It's a deformer that allows you to drag part of a NURBS curve around and poke at it, and have the rest of the curve react smoothly to that displacement/rotation/re-sizing.  Addendum: NURBS curves are also used in wire deformers, so we could use a combination of the two if we wanted to introduce some real fancy deformation behavior.  That is, we could bind a NURBS curve to some section of the face, then use a point-on-curve deformer to interact with the curve, propagating the changes down to the section of face enclosed within the curve.  I don't know why we'd do that, but we could.
+
+## Notes
+<http://download.autodesk.com/us/maya/2010help/index.html?url=Skin_Deformation_Apply_the_Muscle_deformer.htm,topicNumber=d0e366198>
+
+This seems like a very useful primitive for a number of tasks that are probably not ours.  Maybe if we were using some kind of separate NURBS curve to represent, say, eyebrows?  Then we could use this deformer to wonkify the eyebrows easily.  But, that sounds like a weird way to implement eyebrows in the first place.  Like I said above, we could stack it with wire deformers (or wrap deformers, I think), but I don't see a use case for that at the moment. All in all, I'm not getting a real "this is super useful vibe" from this particular tool at the moment. 
