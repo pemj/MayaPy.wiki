@@ -1,5 +1,11 @@
 To make our face change its appearance, we will be using some of the deformers that Maya provides. This document will discuss our investigations and some usage of each of these deformers.
 
+**NOTICE:** There is warning that is common to almost all of these deformers that indicates that animation/rigging should only be performed on a polished/completed mesh.
+> Danger:
+Avoid changing the number of a deformable object’s points (for example, CVs, vertices, or lattice points) after you create a deformer. Changing the number of points can lead to unexpected deformation effects. Try to be sure you are happy with the deformable object’s topology before you begin using deformers. Save a copy of the object in case you want to do further modeling later on.
+
+This warning unfortunately indicates that modeling efforts should be performed and completed prior to performing animation/rigging and that modeling *cannot* be done concurrently.
+
 # Blend Shape
 The concept of a blend shape is to have an interpolation between two identical geometries/meshes that have different shapes. We can apply many blend shapes to one mesh. The result is a collection of "Blend Shape Sliders" that give finite control over a collection of deformers of a geometry.
 
