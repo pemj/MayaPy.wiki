@@ -24,8 +24,10 @@
 
 
 
-# Notes
+# Preamble
 To make our face change its appearance, we will be using some of the deformers that Maya provides. This document will discuss our investigations and some usage of each of these deformers.
+
+We have produced short video demonstrations of some of the various deformers and posted them on a [Google Drive Shared Location](https://drive.google.com/folderview?id=0B9WchRkSOWwJNFhlcXNJWGJyekE&usp=sharing).
 
 **NOTICE:** There is warning that is common to almost all of these deformers that indicates that animation/rigging should only be performed on a polished/completed mesh.
 > Danger:
