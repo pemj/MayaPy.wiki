@@ -6,7 +6,7 @@
 
 3. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#cluster-deformer) 
 
-4. [Cluster Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#texture-deformer)
+4. [Texture Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#texture-deformer)
  
 5. [Wire Deformer](https://github.com/pemj/MayaPy/wiki/Maya-Deformers:-Facial-Rigging#wire-deformer) 
 
