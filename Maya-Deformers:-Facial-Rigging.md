@@ -92,6 +92,10 @@ In wire deformation, we make use of a NURBS curve that encloses and binds some s
 
 Blend shapes give us the ability to automate something like traditional hand-drawn animation techniques: we've got some key frames, but the work in between isn't very important.  Cluster deformers are a bit more like claymation: we have complete and utter control over the shape of the object, but nothing is handled for us, so we're going to have to do a lot of manual work.  Wire deformers, in this context, are a bit more like attaching strings to some figurines and turning the whole affair into a puppet show.  We might sacrifice a bit of fine-grained control, but for an equivalent amount of effort with a cluster deformer, the wire deformer tends to produce much nicer looking results.
 
+## More Notes
+Wire deformer give the ability to modify verticies based on a NURBs curve's transformation and verticies. Deformations made to the NURBs curve are indirectly represented on the object-under-effect. Wire deformers feel like a good candidate for basic control of lines on a face.
+
+A very nice feature of wire deformers is the ability to "paint weights" which essentially let the object know how much each of its vertex should be effected by the wire deformer. 
 
 
 # Wrap Deformer, Lattice Deformer
