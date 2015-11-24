@@ -1,0 +1,22 @@
+# Overview
+This page is for investigations and the resultant findings when trying to deform an Alien face toward the goal of achieving six different degrees of freedom of a Chernoff Face:
+
+1. Head Eccentricity
+    * Height to Width ratio
+1. Eye Size
+1. Eye Spacing
+1. Eyebrow Slope
+    * Angry, Surprised
+1. Mouth Curvature
+1. Mouth Size
+
+# Deforming via Manually Modeled Blend Shapes
+We have found most power comes from manually modifying the original mesh via blend shapes.
+
+# Issues
+
+## Translating & Scaling Eyes to Match Eye Sockets
+Our current solution for this problem is to simply constrain how we interact with the eyeballs. If we limit their translation and scaling to match the eye socket translation and scaling, then we can easily adjust the eyeballs to match the eye sockets. We do this using a cluster deformer and imposing the constraints on that object instead of directly applying the constraints to the eyeballs. 
+
+## Modifying Head Eccentricity **Without** Effecting Eye Socket
+This problem was relatively easily solved by manually assuring that the eye sockets were identical before and after applying the blend shape.
