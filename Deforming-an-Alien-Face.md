@@ -26,8 +26,11 @@ Solutions:
 
 1. There are cases where it will make sens to have a QT Slider mapped directly to a blend shape.
     * Head Eccentricity
-2. In some cases, it will make sense to have QT Slider be broken down into two different blend shapes. E.g. QT[-1,0) => BlendShape1[0,1] and QT[0,1] => BlendShape2[0,1]
+    * Eye size
+    * Eye spacing
+2. In some cases, it will make sense to have QT Slider be broken down into two different blend shapes. E.g. QT[-1,0) => BlendShape1[0,1] and QT[0,1] => BlendShape2[0,1].  Current applicable cases include:
     * Mouth Shape
+    * Eyebrow Angle
 3. In other cases, our QT Slider will have to map to blend shapes as well as other deformers.
     * Eye Size
     * Eye Width
