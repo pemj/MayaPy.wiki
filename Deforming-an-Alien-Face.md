@@ -20,3 +20,14 @@ Our current solution for this problem is to simply constrain how we interact wit
 
 ## Modifying Head Eccentricity **Without** Effecting Eye Socket
 This problem was relatively easily solved by manually assuring that the eye sockets were identical before and after applying the blend shape.
+
+## Mapping Blend Shapes++ to QT Sliders
+Solutions:
+
+1. There are cases where it will make sens to have a QT Slider mapped directly to a blend shape.
+    * Head Eccentricity
+2. In some cases, it will make sense to have QT Slider be broken down into two different blend shapes. E.g. QT[-1,0) => BlendShape1[0,1] and QT[0,1] => BlendShape2[0,1]
+    * Mouth Shape
+3. In other cases, our QT Slider will have to map to blend shapes as well as other deformers.
+    * Eye Size
+    * Eye Width
