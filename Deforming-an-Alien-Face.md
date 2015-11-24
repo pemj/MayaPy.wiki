@@ -24,7 +24,7 @@ This problem was relatively easily solved by manually assuring that the eye sock
 ## Mapping Blend Shapes++ to QT Sliders
 Solutions:
 
-1. There are cases where it will make sens to have a QT Slider mapped directly to a blend shape.
+1. There are cases where it will make sens to have a QT Slider mapped directly to a blend shape, such as:
     * Head Eccentricity
     * Eye size
     * Eye spacing
@@ -34,3 +34,6 @@ Solutions:
 3. In other cases, our QT Slider will have to map to blend shapes as well as other deformers.
     * Eye Size
     * Eye Width
+
+# Going Forward
+We haven't quite finalized our deformers, but we have prototyped a sufficiently broad subset of the deformer functionality to be well-assured of our ability to carry out the final stage of deformation development with the knowledge and tools at hand.  The python and QT code are about complete, with the exception of namespace issues pending the finalization of the deformers and maya object namespace, and some tweaks regarding the proper blend of parameters for the compound deformer cases listed above.
