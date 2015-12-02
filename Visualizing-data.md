@@ -1,7 +1,7 @@
-This is currently in the preliminary stages, but we'd like to use our face generation code to generate faces that represent scalar values of a dataset pulled from the US census bureau.
+This is currently in the preliminary stages, but we'd like to use our face generation code to generate faces that represent scalar values of a dataset pulled from the US census bureau.  More specifically, we'll be pulling from the 5 year American Communities Survey, which has a very broad range of statistics.
 
-Our plan, as it stands, is to extract fun looking lat/long locations from Google Maps, then to use the batch functionality of the bureau's geocoding API to map from lat/long to the location format expected for API calls to the census datasets.
+First, we have to find some interesting looking locations.  The US Census API requires that positional data be provided in the form of FIPS codes.  fcc.gov maintains an API that accepts queries containing lat/long pairs, and returns FIPS codes usable with the census API.
 
-Once we have those indices, we can extract economic and social data about those locations, and make decisions regarding which values we should map to which degrees of freedom.
+Now that we have the locational information, we want to pull some interesting data from those locations.  The Census API contains a ton of data, and requests for this data must access it based on very terse variable names.  These names are enumerate (here)[http://api.census.gov/data/2013/acs5/profile/variables.xml], and we plan to sift through them to find values that make some level of sense with the degrees of freedom we bind them to.
 
 In addition, we'll need to determine how to scale those values to map meaningfully to the values expected from our deformer.  That is, if the median household income of a region is $34,000 a year, how do we map that to some value between -100 and 100?  We may, for instance, choose to compare that to a state/national median income, with the largest divergences (both positive and negative) being mapped to our endpoints, and other values being interpolated to cover that range.
